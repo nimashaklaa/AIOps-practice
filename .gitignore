@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ML Models (can be large)
+models/
+*.pkl
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (data is stored in Docker volumes, not here)
+prometheus-data/
+grafana-data/
+
+# Environment
+.env
+.env.local
